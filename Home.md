@@ -1,6 +1,57 @@
-Welcome to the Zula wiki!
+# Welcome to the Zula wiki!
 
-Good pages to get started:
+This is a project run by the reading tribe, designed to increase diversity in children's literature.
+
+The project is intended to be community driven, i.e. for the community by the community.
+
+## Quickstart: Dev Environment
+
+Prerequisites:
+1. Golang (1.16)
+2. NPM & Node.js
+3. Docker
+4. Docker Compose
+
+This assumes you are using a UNIX-like operating system (Linux, MacOS)
+
+### Installing Dependencies
+
+First, we'll install the dependencies for the Golang API server
+
+Change directories to the API folder
+
+    $ cd zula/src/api/
+
+Run the go CLI
+
+    $ go mod tidy
+
+Next, we'll install the frontend libraries and dependencies used by the React SPA
+
+Change directories to the webapp folder
+
+    $ cd zula/src/webapp/
+
+Run the npm cli
+
+    $ npm i
+
+### Running things
+
+Start up mongo and mongo-express using docker-compose.yaml (in the root of the repository)
+
+    $ docker-compose up -d mongo mongo-express
+
+To run the API server, run the following command in the API folder
+
+    $ go run ./cmd/api/main.go
+
+To run the React SPA development server, run the following in the webapp folder
+
+    $ npm run start
+
+## Good pages to get stuck in:
+* [Testing](https://github.com/reading-tribe/zula/wiki/Testing)
 * [Backend](https://github.com/reading-tribe/zula/wiki/Backend)
 * [Frontend](https://github.com/reading-tribe/zula/wiki/Frontend)
 * [Database](https://github.com/reading-tribe/zula/wiki/Database)
