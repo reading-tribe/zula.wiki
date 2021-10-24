@@ -4,6 +4,8 @@ This is a project run by the reading tribe, designed to increase diversity in ch
 
 The project is intended to be community driven, i.e. for the community by the community.
 
+We are currently building towards an MVP Web Application, you can follow along with us (or get involved) [here](https://github.com/reading-tribe/zula/projects/1)
+
 ## Quickstart: Dev Environment
 
 Prerequisites:
