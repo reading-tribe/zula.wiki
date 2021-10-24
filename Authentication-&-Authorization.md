@@ -1,1 +1,1 @@
-Stub
+We plan to use Auth0 for Authentication & Authorization across the frontend and backend, during the MVP phase.
