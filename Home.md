@@ -1,7 +1,7 @@
 Welcome to the Zula wiki!
 
 Good pages to get started:
-* Backend
+* [Backend](https://github.com/reading-tribe/zula/wiki/Backend)
 * Frontend
 * Database
 * Indexer
