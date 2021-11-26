@@ -35,11 +35,11 @@ func (uL *UsersList) GetUserById(id string) (*User, error) ...
 
 # Account
 
-### Description
+## Description
 
 An account belonging to a user, which may contain sub accounts (akin to sub-accounts in Netflix).
 
-### Typescript Representation
+## Typescript Representation
 
 ```typescript
 export interface SubAccount {
