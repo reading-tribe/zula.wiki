@@ -8,51 +8,48 @@ We are currently building towards an MVP Web Application, you can follow along w
 
 To find out how this project is organised, please consult the [product tribe](https://github.com/reading-tribe/zula/wiki/the-product-tribe) page.
 
-## Quickstart: Dev Environment
+## Local Development
 
-Prerequisites:
-1. Golang (1.16)
-2. NPM & Node.js
-3. Docker
-4. Docker Compose
+Running Zula in local development mode requires:
+- bash
+- go (1.16)
+- npm (7.15.1) and node (v16.3.0)
 
-This assumes you are using a UNIX-like operating system (Linux, MacOS)
+**Note:** Stop any running docker containers for the api, seeder or webapp before starting the system in local development mode
 
-### Installing Dependencies
+First, start mongo and mongo express
 
-First, we'll install the dependencies for the Golang API server
+    $ docker-compose up -d --build mongo mongo-express
 
-Change directories to the API folder
+Next, move into the api folder
 
-    $ cd zula/src/api/
+    $ cd src/api
 
-Run the go CLI
+If necessary, install go dependencies
 
-    $ go mod tidy
+    $ go mod download
 
-Next, we'll install the frontend libraries and dependencies used by the React SPA
+Run the seeder in development mode (if needed)
 
-Change directories to the webapp folder
+    $ ./start-dev -c seeder
 
-    $ cd zula/src/webapp/
+Once it has completed, start the api in development mode
 
-Run the npm cli
+    $ ./start-dev -c api
+
+In another terminal we can start the webapp in local development mode
+
+    $ cd ../webapp
+
+If necessary, install NPM dependencies
 
     $ npm i
 
-### Running things
+Run the webapp server in local development mode
 
-Start up mongo and mongo-express using docker-compose.yaml (in the root of the repository)
+    $ ./start-dev -c webapp
 
-    $ docker-compose up -d mongo mongo-express
-
-To run the API server, run the following command in the API folder
-
-    $ go run ./cmd/api/main.go
-
-To run the React SPA development server, run the following in the webapp folder
-
-    $ npm run start
+At this point the webapp should be accessible at `localhost:3000` or use the API at `localhost:1323`
 
 ## Good pages to get stuck in:
 * [Testing](https://github.com/reading-tribe/zula/wiki/Testing)
