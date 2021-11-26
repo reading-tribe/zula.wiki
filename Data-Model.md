@@ -81,9 +81,9 @@ func (aL *AccountsList) GetAccountById(id string) (*Account, error) ...
 
 # Book
 
-A book and its different translations.
-
 ## Description
+
+A book and its different translations.
 
 ## Typescript Representation
 
