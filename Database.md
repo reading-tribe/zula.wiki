@@ -1,1 +1,1 @@
-Stub
+For the MVP phase we will be using MongoDB (managed by Digital Ocean)
