@@ -6,7 +6,7 @@ The project is intended to be community driven, i.e. for the community by the co
 
 We are currently building towards an MVP Web Application, you can follow along with us (or get involved) [here](https://github.com/reading-tribe/zula/projects/1)
 
-To find out how this project is organised, please consult the [product tribe](https://github.com/reading-tribe/zula/wiki/CICD) page.
+To find out how this project is organised, please consult the [product tribe](https://github.com/reading-tribe/zula/wiki/the-product-tribe) page.
 
 ## Quickstart: Dev Environment
 
