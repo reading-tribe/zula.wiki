@@ -58,7 +58,7 @@ export interface AccountsList {
 }
 ```
 
-### Golang Representation
+## Golang Representation
 
 ```go
 type SubAccount struct {
