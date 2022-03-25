@@ -1,1 +1,0 @@
-To enable faster searching we will index our data with a deployed instance of [typesense](https://typesense.org/), an open-source search-engine written in C++
